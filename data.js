@@ -488,6 +488,138 @@ module.exports = {
       ],
       "rawMaterials": "Globe or painted foam sphere; bright LED lamp or torch to represent the Sun; stable stands; low-voltage battery and switch for the lamp; optional low-speed motor and holder to rotate the globe; labels; cardboard base.",
       "speech": "This model explains why we have day and night. The Sun lights up the half of Earth that faces it, while the opposite half is in darkness. Earth rotates on its axis, and different places move into and out of sunlight during this rotation. One complete rotation takes about 24 hours, producing the daily cycle of day and night."
+    },
+    {
+      "id": 21,
+      "title": "Working Water Cycle Model",
+      "category": "Earth & Space",
+      "concept": "Evaporation, condensation, precipitation, and groundwater collection",
+      "image": "/images/default-project.svg",
+      "difficulty": "Beginner",
+      "buildTime": "2 hours",
+      "realWorldApp": "Weather forecasting, agriculture irrigation planning, watershed conservation, and freshwater desalination systems.",
+      "howItWorks": "A warm heat lamp (representing the Sun) gently heats water in a clear ocean reservoir, causing evaporation. Rising water vapour cools against an ice-cooled cloud chamber at the top, condensing into droplets that fall as rain (precipitation) down a mountain slope back into the river and sea.",
+      "materials": [
+        "Transparent plastic container or aquarium dome",
+        "Cardboard or thermocol mountain landscape",
+        "Small water pump or heat lamp (Sun)",
+        "Ice cubes in a top tray (cooling cloud)",
+        "Blue-tinted water",
+        "Cotton wool for clouds",
+        "Plastic tubing and sealant",
+        "Labels and markers"
+      ],
+      "rawMaterials": "Transparent plastic container or aquarium dome; Cardboard or thermocol mountain landscape; Small water pump or heat lamp (Sun); Ice cubes in a top tray (cooling cloud); Blue-tinted water; Cotton wool for clouds; Plastic tubing and sealant; Labels and markers.",
+      "speech": "Good morning. This working model demonstrates Earth’s continuous water cycle. Heat energy from the sun warms water in rivers and oceans, turning it into invisible water vapour through evaporation. As this warm vapour rises and meets cooler air high in the sky, it cools down and turns back into tiny water droplets through condensation to form clouds. When the droplets become heavy, they fall back to the ground as rain—known as precipitation—and flow back into lakes and oceans to repeat the cycle endlessly."
+    },
+    {
+      "id": 22,
+      "title": "Working Rocket Launch Model",
+      "category": "Physics",
+      "concept": "Newton’s Third Law of Motion (action–reaction) and thrust propulsion",
+      "image": "/images/default-project.svg",
+      "difficulty": "Intermediate",
+      "buildTime": "2 hours",
+      "realWorldApp": "Space satellite launches, aerospace propulsion engineering, and jet engine thrust dynamics.",
+      "howItWorks": "Air is pumped into an inverted plastic bottle partially filled with water, building high internal pressure. When the release latch opens, compressed air forces water downward out of the nozzle at high velocity, creating an equal and opposite upward thrust that launches the rocket skyward.",
+      "materials": [
+        "Empty 1.5 L PET bottle (rocket body)",
+        "Cardboard fins and paper nose cone",
+        "Rubber cork or quick-release valve nozzle",
+        "Bicycle air pump with pressure gauge",
+        "PVC pipe launch stand",
+        "Water",
+        "Strong waterproof tape and glue"
+      ],
+      "rawMaterials": "Empty 1.5 L PET bottle (rocket body); Cardboard fins and paper nose cone; Rubber cork or quick-release valve nozzle; Bicycle air pump with pressure gauge; PVC pipe launch stand; Water; Strong waterproof tape and glue.",
+      "speech": "Good morning. This rocket model demonstrates Newton’s Third Law of Motion: for every action, there is an equal and opposite reaction. When we pump air into the bottle partially filled with water, pressure builds inside. Releasing the lock pushes the water rapidly downward through the nozzle—that is the action force. In response, an equal upward thrust launches the rocket into the air—that is the reaction force. Real space rockets use this exact same physics using hot exhaust gases instead of water."
+    },
+    {
+      "id": 23,
+      "title": "Motorized Newton’s Colour Disk",
+      "category": "Optics",
+      "concept": "Dispersion and additive colour mixing via persistence of vision",
+      "image": "/images/default-project.svg",
+      "difficulty": "Beginner",
+      "buildTime": "1 hour",
+      "realWorldApp": "Optical physics education, display screen RGB colour synthesis, stage lighting design, and visual persistence research.",
+      "howItWorks": "A circular card painted with the seven VIBGYOR spectrum sectors is mounted on a high-speed DC motor shaft. When spun rapidly, the human eye’s persistence of vision blends the seven reflected wavelengths together, making the rotating disk appear nearly white.",
+      "materials": [
+        "Cardboard base",
+        "White circular chart paper disk",
+        "VIBGYOR colour markers or acrylic paints (Violet, Indigo, Blue, Green, Yellow, Orange, Red)",
+        "High-RPM DC motor (3–6 V)",
+        "Battery holder and batteries",
+        "On/off switch and connecting wires",
+        "Hot glue and protractor"
+      ],
+      "rawMaterials": "Cardboard base; White circular chart paper disk; VIBGYOR colour markers or acrylic paints (Violet, Indigo, Blue, Green, Yellow, Orange, Red); High-RPM DC motor (3–6 V); Battery holder and batteries; On/off switch and connecting wires; Hot glue and protractor.",
+      "speech": "Good morning. This model demonstrates Isaac Newton’s famous colour disk experiment. Sunlight or white light actually looks colourless, yet it is a mixture of seven colours: violet, indigo, blue, green, yellow, orange, and red. When our disk is stationary, we see all seven coloured sections separately. When we switch on the motor, the disk spins so fast that our eyes blend all seven reflected colours together due to persistence of vision, proving that combining the seven rainbow colours produces white light."
+    },
+    {
+      "id": 24,
+      "title": "Motorized Walking & Obstacle Robot",
+      "category": "Mechanics",
+      "concept": "Electromechanical energy conversion, gear torque, and crank-rocker linkage",
+      "image": "/images/default-project.svg",
+      "difficulty": "Intermediate",
+      "buildTime": "3 hours",
+      "realWorldApp": "Industrial assembly automation, warehouse logistics bots, planetary exploration rovers, and assistive medical robotics.",
+      "howItWorks": "Battery power drives a high-torque DC geared motor connected to off-centre crank pins or axle wheels. As the shaft rotates, circular rotary motion is converted into synchronized alternating leg strides or driven wheel motion controlled by a simple switch circuit.",
+      "materials": [
+        "BO geared DC motors (2 pcs) or single dual-shaft geared motor",
+        "Cardboard, foam board, or craft sticks for chassis and legs",
+        "9 V or 2x AA battery pack with switch",
+        "Popsicle sticks and brass brads or straws for crank linkages",
+        "Plastic bottle caps or wheels",
+        "Connecting wires and hot glue"
+      ],
+      "rawMaterials": "BO geared DC motors (2 pcs) or single dual-shaft geared motor; Cardboard, foam board, or craft sticks for chassis and legs; 9 V or 2x AA battery pack with switch; Popsicle sticks and brass brads or straws for crank linkages; Plastic bottle caps or wheels; Connecting wires and hot glue.",
+      "speech": "Good morning. This model shows how robots convert electrical energy into controlled mechanical movement. Electricity from the battery flows through a switch into the geared DC motor, which increases turning torque while keeping speed manageable. Through crank linkages attached to the motor shaft, circular spinning motion is converted into steady walking motion. Similar mechanical principles allow real robots to navigate factories, explore Mars, and perform automated tasks safely."
+    },
+    {
+      "id": 25,
+      "title": "3D Cross-Section Earth Layers Model",
+      "category": "Earth & Space",
+      "concept": "Planetary internal differentiation: Crust, Mantle, Outer Core, and Inner Core",
+      "image": "/images/default-project.svg",
+      "difficulty": "Beginner",
+      "buildTime": "2 hours",
+      "realWorldApp": "Seismology and earthquake prediction, geothermal energy exploration, volcanic hazard monitoring, and geomagnetism research.",
+      "howItWorks": "A layered cutaway sphere reveals Earth’s four distinct concentric zones ordered by density and temperature: a thin solid rocky Crust on the surface, a thick semi-molten convective Mantle, a liquid iron-nickel Outer Core generating Earth’s magnetic field, and a solid super-hot Inner Core at the centre.",
+      "materials": [
+        "Large hollow thermocol or papier-mache sphere (cut to a 90-degree wedge)",
+        "Coloured modelling clay or acrylic paints (Blue/Green, Brown, Orange, Red, Yellow)",
+        "Cardboard display stand",
+        "Toothpick flag labels for Crust, Mantle, Outer Core, and Inner Core",
+        "Craft cutter and glue"
+      ],
+      "rawMaterials": "Large hollow thermocol or papier-mache sphere (cut to a 90-degree wedge); Coloured modelling clay or acrylic paints (Blue/Green, Brown, Orange, Red, Yellow); Cardboard display stand; Toothpick flag labels for Crust, Mantle, Outer Core, and Inner Core; Craft cutter and glue.",
+      "speech": "Good morning. This 3D cutaway model illustrates the four main layers inside planet Earth. On the very outside is the Crust—the thin solid rock layer where continents, oceans, and all life exist. Beneath it lies the Mantle, a thick layer of hot, slowly flowing rock responsible for tectonic plate movement and volcanoes. Deeper inside is the liquid iron-nickel Outer Core, whose swirling motion creates Earth’s protective magnetic field. Finally, at the centre sits the solid Inner Core, kept solid by immense gravitational pressure despite temperatures rivaling the surface of the Sun."
+    },
+    {
+      "id": 26,
+      "title": "Multi-Layer Natural Water Filtration Model",
+      "category": "Chemistry",
+      "concept": "Physical sedimentation, multi-stage mechanical straining, and activated charcoal adsorption",
+      "image": "/images/default-project.svg",
+      "difficulty": "Beginner",
+      "buildTime": "1.5 hours",
+      "realWorldApp": "Municipal drinking water treatment plants, household RO/carbon water purifiers, disaster-relief emergency filtration kits, and industrial wastewater recycling.",
+      "howItWorks": "Muddy water poured into the top passes down through progressively finer filter beds: large pebbles trap leaves and big debris, gravel catches medium grit, fine sand strains tiny suspended silt particles, and activated charcoal chemically adsorbs dissolved impurities, odours, and discolouration before clean water collects at the bottom.",
+      "materials": [
+        "Large inverted plastic bottle (cut base open as funnel)",
+        "Clear collection beaker or lower half of bottle",
+        "Large clean pebbles",
+        "Medium aquarium gravel",
+        "Fine washed river sand",
+        "Activated charcoal powder or crushed charcoal granules",
+        "Cotton wool and filter paper/cloth at the neck",
+        "Rubber band",
+        "Muddy water sample for live demo"
+      ],
+      "rawMaterials": "Large inverted plastic bottle (cut base open as funnel); Clear collection beaker or lower half of bottle; Large clean pebbles; Medium aquarium gravel; Fine washed river sand; Activated charcoal powder or crushed charcoal granules; Cotton wool and filter paper/cloth at the neck; Rubber band; Muddy water sample for live demo.",
+      "speech": "Good morning. This working model demonstrates how multi-stage water filtration turns muddy water clear and clean. When dirty water enters from the top, each layer performs a specific job from coarse to fine: pebbles and gravel block large leaves and stones, fine sand traps tiny suspended mud particles, and activated charcoal removes bad odours, colour, and chemical impurities through adsorption. Finally, the cotton base catches any remaining dust particles so clear filtered water collects below. This is the same fundamental sequence used in city water treatment plants."
     }
   ],
   "presentationFormula": [
