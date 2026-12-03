@@ -16,8 +16,8 @@ const isDev = process.env.NODE_ENV === 'development' ||
               process.execArgv.includes('--watch');
 
 // Parse request bodies and cookies
-app.use(express.json());
-app.use(express.urlencoded({ extended: true }));
+app.use(express.json({ limit: '10mb' }));
+app.use(express.urlencoded({ extended: true, limit: '10mb' }));
 app.use(cookieParser());
 
 // Multer storage for project photos when ready
@@ -370,6 +370,24 @@ app.get('/admin/api/export-csv', requireAdminAuth, (req, res) => {
   res.setHeader('Content-Type', 'text/csv');
   res.setHeader('Content-Disposition', 'attachment; filename="science_fair_2026_assignments.csv"');
   res.send(csv);
+});
+
+// Export full state JSON backup (Protected)
+app.get('/admin/api/export-state', requireAdminAuth, (req, res) => {
+  const backup = dataManager.exportStateData();
+  const dateStr = dataManager.getLocalDateString();
+  res.setHeader('Content-Type', 'application/json');
+  res.setHeader('Content-Disposition', `attachment; filename="science_fair_state_backup_${dateStr}.json"`);
+  res.send(JSON.stringify(backup, null, 2));
+});
+
+// Restore full state from JSON backup (Protected)
+app.post('/admin/api/import-state', requireAdminAuth, (req, res) => {
+  const result = dataManager.importStateData(req.body);
+  if (!result.success) {
+    return res.status(400).json(result);
+  }
+  res.json(result);
 });
 
 // -------------------------------------------------------------

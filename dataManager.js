@@ -603,6 +603,77 @@ function isVotingOpen() {
   return getLocalDateString() >= exDate;
 }
 
+// -------------------------------------------------------------
+// STATE BACKUP & RESTORE
+// -------------------------------------------------------------
+
+function exportStateData() {
+  return {
+    exportedAt: new Date().toISOString(),
+    states: stateCache.states || {},
+    customProjects: stateCache.customProjects || [],
+    ratings: stateCache.ratings || {},
+    deletedProjectIds: stateCache.deletedProjectIds || [],
+    exhibitionDate: stateCache.exhibitionDate || ''
+  };
+}
+
+function importStateData(incoming, options = {}) {
+  if (!incoming || typeof incoming !== 'object') {
+    return { success: false, error: 'Invalid backup JSON format.' };
+  }
+  if (!incoming.states && !incoming.customProjects && !incoming.ratings) {
+    return { success: false, error: 'Backup JSON does not contain valid science fair state data.' };
+  }
+
+  const preserveAdmin = options.preserveAdminSecurity !== false;
+  const restoredSecurity = preserveAdmin
+    ? (stateCache.adminSecurity || incoming.adminSecurity || null)
+    : (incoming.adminSecurity || stateCache.adminSecurity || null);
+
+  stateCache = {
+    states: (incoming.states && typeof incoming.states === 'object') ? incoming.states : {},
+    customProjects: Array.isArray(incoming.customProjects) ? incoming.customProjects : [],
+    ratings: (incoming.ratings && typeof incoming.ratings === 'object') ? incoming.ratings : {},
+    deletedProjectIds: Array.isArray(incoming.deletedProjectIds) ? incoming.deletedProjectIds : [],
+    adminSecurity: restoredSecurity,
+    exhibitionDate: typeof incoming.exhibitionDate === 'string' ? incoming.exhibitionDate : ''
+  };
+
+  // Ensure any missing base models are populated safely
+  baseData.models.forEach(m => {
+    if (!stateCache.states[m.id]) {
+      stateCache.states[m.id] = {
+        assignedStudents: [],
+        assignedStudent: '',
+        studentRoll: '',
+        status: 'Available',
+        boothNumber: `Table ${m.id < 10 ? '0' + m.id : m.id}`,
+        submissionDate: '',
+        notes: '',
+        award: 'None'
+      };
+    } else {
+      if (!stateCache.states[m.id].assignedStudents) {
+        stateCache.states[m.id].assignedStudents = parseStudents(stateCache.states[m.id].assignedStudent);
+      }
+      if (!stateCache.states[m.id].award) {
+        stateCache.states[m.id].award = 'None';
+      }
+    }
+  });
+
+  saveStateData(stateCache);
+  console.log('[Backup] Successfully imported and restored website state.');
+  return {
+    success: true,
+    models: getAllModels(),
+    stats: getStats(),
+    exhibitionDate: getExhibitionDate(),
+    isVotingOpen: isVotingOpen()
+  };
+}
+
 module.exports = {
   getAllModels,
   getModel,
@@ -624,5 +695,7 @@ module.exports = {
   getExhibitionDate,
   setExhibitionDate,
   isVotingOpen,
-  getLocalDateString
+  getLocalDateString,
+  exportStateData,
+  importStateData
 };

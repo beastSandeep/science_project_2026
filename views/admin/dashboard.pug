@@ -322,6 +322,23 @@ html(lang="en")
               )
                 | Lock / Clear
 
+            //- Separator & State Backup / Restore Controls
+            div(class="hidden sm:block h-6 w-px bg-slate-700 mx-1")
+            a(
+              href="/admin/api/export-state"
+              class="px-3 py-1.5 rounded-xl bg-cyan-500/15 hover:bg-cyan-500/25 border border-cyan-500/35 text-cyan-300 text-xs font-semibold transition flex items-center space-x-1"
+              title="Download full website state JSON backup (projects, assignments, awards, votes)"
+            )
+              span 💾
+              span Backup State
+            label(
+              class="cursor-pointer px-3 py-1.5 rounded-xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/35 text-amber-300 text-xs font-semibold transition flex items-center space-x-1"
+              title="Restore website state from a previously exported JSON backup"
+            )
+              input(type="file" accept="application/json,.json" class="hidden" @change="importStateBackup($event)")
+              span 📤
+              span Restore State
+
         //- Filter & Management Controls
         div(class="glass-panel rounded-2xl p-4 sm:p-5 border border-slate-800 space-y-4")
           div(class="flex flex-col sm:flex-row gap-3 items-stretch sm:items-center")
@@ -1398,6 +1415,41 @@ html(lang="en")
               alert('Network error saving exhibition date.');
             } finally {
               this.isSavingDate = false;
+            }
+          },
+
+          async importStateBackup(event) {
+            const file = event.target.files[0];
+            event.target.value = '';
+            if (!file) return;
+
+            if (!confirm(`Restore website state from "${file.name}"?\n\nThis will update project assignments, statuses, awards, custom projects, votes, and exhibition date.`)) {
+              return;
+            }
+
+            try {
+              const rawText = await file.text();
+              const parsed = JSON.parse(rawText);
+
+              this.showToast('Restoring website state...');
+              const res = await fetch('/admin/api/import-state', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(parsed)
+              });
+              const data = await res.json();
+              if (!res.ok || !data.success) {
+                alert(data.error || 'Failed to restore backup state.');
+              } else {
+                this.models = data.models;
+                this.stats = data.stats;
+                this.exhibitionDate = data.exhibitionDate || '';
+                this.exhibitionDateInput = this.exhibitionDate;
+                this.isVotingOpen = Boolean(data.isVotingOpen);
+                this.showToast('Website state restored successfully!');
+              }
+            } catch (err) {
+              alert('Invalid JSON backup file or restore error: ' + err.message);
             }
           },
 

@@ -96,6 +96,7 @@ The portal includes an administrative management console for event coordinators 
 - **Exhibition Booths:** Assign physical table and booth numbers for fair setup.
 - **Coordinator Notes:** Internal evaluation and setup remarks.
 - **Roster Export:** One-click CSV roster export with team members and award recognitions for official records.
+- **State Backup & Restore (JSON):** Download a full JSON backup of all project assignments, custom models, awards, votes, and exhibition schedule directly from `/admin` and restore it anytime without losing data (`data/projects-state.json` is gitignored so `git pull` updates never overwrite live server data).
 
 ---
 
