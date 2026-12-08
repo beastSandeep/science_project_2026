@@ -620,6 +620,28 @@ module.exports = {
       ],
       "rawMaterials": "Large inverted plastic bottle (cut base open as funnel); Clear collection beaker or lower half of bottle; Large clean pebbles; Medium aquarium gravel; Fine washed river sand; Activated charcoal powder or crushed charcoal granules; Cotton wool and filter paper/cloth at the neck; Rubber band; Muddy water sample for live demo.",
       "speech": "Good morning. This working model demonstrates how multi-stage water filtration turns muddy water clear and clean. When dirty water enters from the top, each layer performs a specific job from coarse to fine: pebbles and gravel block large leaves and stones, fine sand traps tiny suspended mud particles, and activated charcoal removes bad odours, colour, and chemical impurities through adsorption. Finally, the cotton base catches any remaining dust particles so clear filtered water collects below. This is the same fundamental sequence used in city water treatment plants."
+    },
+    {
+      "id": 27,
+      "title": "3D Atmospheric Layers Model",
+      "category": "Earth & Space",
+      "concept": "Vertical structure of Earth’s atmosphere: Troposphere, Stratosphere, Mesosphere, Thermosphere, and Exosphere",
+      "image": "/images/default-project.svg",
+      "difficulty": "Beginner",
+      "buildTime": "2 hours",
+      "realWorldApp": "Aviation flight-level routing, ozone layer protection, weather forecasting, satellite orbital placement, and radio signal propagation.",
+      "howItWorks": "Stacked translucent or curved diorama tiers depict each atmospheric zone by altitude, temperature gradient, and key phenomenon—clouds and weather in the Troposphere, the ozone layer and jet airliners in the Stratosphere, burning meteors in the Mesosphere, auroras and the ISS in the Thermosphere, and satellites fading into outer space in the Exosphere.",
+      "materials": [
+        "Sturdy cardboard or foam-board base and vertical backdrop",
+        "Coloured chart paper or translucent acetate sheets (5 shades from sky blue to deep space black)",
+        "Cotton wool for clouds (Troposphere)",
+        "Mini paper or clay cutouts (airplane, weather balloon, meteor, aurora, satellite)",
+        "Toothpicks or small wooden sticks for altitude markers",
+        "Acrylic paints or markers",
+        "Glue, scissors, and printed layer labels"
+      ],
+      "rawMaterials": "Sturdy cardboard or foam-board base and vertical backdrop; Coloured chart paper or translucent acetate sheets (5 shades from sky blue to deep space black); Cotton wool for clouds (Troposphere); Mini paper or clay cutouts (airplane, weather balloon, meteor, aurora, satellite); Toothpicks or small wooden sticks for altitude markers; Acrylic paints or markers; Glue, scissors, and printed layer labels.",
+      "speech": "Good morning. This 3D model illustrates the five main layers of Earth’s atmosphere extending from the ground into outer space. Closest to Earth is the Troposphere, where all weather, rain, and clouds occur and where we breathe. Above it is the Stratosphere, which contains the vital ozone layer that shields us from harmful ultraviolet rays and where commercial jets cruise smoothly. Next is the Mesosphere, the coldest layer that burns up incoming meteors as shooting stars. Higher up lies the Thermosphere, home to colourful auroras and the International Space Station. Finally, the outermost Exosphere gradually thins out into space where communication satellites orbit."
     }
   ],
   "presentationFormula": [

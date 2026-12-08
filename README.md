@@ -1,6 +1,6 @@
 # 🔬 Science Fair Project Lab – Working Models Portal
 
-A modern, responsive, and minimalist web portal showcasing **26+ practical working science models** designed for science exhibitions, fairs, and STEM demonstrations.
+A modern, responsive, and minimalist web portal showcasing **27+ practical working science models** designed for science exhibitions, fairs, and STEM demonstrations.
 
 Created and owned by **Sandeep Singh** ([@beastSandeep](https://github.com/beastSandeep)).
 
@@ -18,7 +18,7 @@ Each model includes its core scientific principles, required materials, working 
 
 ## 🌟 Key Features
 
-- **26+ Working Science Models:** Across 7 categories including Physics, Mechanics, Electricity, Optics, Biology, Chemistry, and Earth & Space (plus custom projects via Admin).
+- **27+ Working Science Models:** Across 7 categories including Physics, Mechanics, Electricity, Optics, Biology, Chemistry, and Earth & Space (plus custom projects via Admin).
 - **Modern & Minimalist Design:** Built with Tailwind CSS, dark slate aesthetic, glassmorphic cards, and custom scientific accents.
 - **Scientific Particle Animation:** Interactive HTML5 canvas with real-time atomic orbits and particle bonds that react to mouse and touch gestures.
 - **Scroll Entrance Animations:** Smooth viewport entrance animations that trigger strictly once as visitors scroll down the home page.
